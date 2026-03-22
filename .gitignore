@@ -1,0 +1,17 @@
+# Virtual Environment
+djangoenv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Database (Local SQLite if any)
+*.sqlite3
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Private Settings (Optional but good practice)
+.env
+local_settings.py
